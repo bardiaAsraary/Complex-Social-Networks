@@ -51,13 +51,13 @@ The script loads the two CSV files and builds a NetworkX graph:
 - Edges are added with attributes from `lastfm_asia_edges.csv`
 
 
-##🎨 2. Network Visualization
+## 🎨 2. Network Visualization
 A spring (force-directed) layout is used:
 
 nx.draw(G, pos, with_labels=False, node_size=2, alpha=0.7)
 This allows seeing the cluster structure and overall topology.
 
-##🔬 3. Synthetic Network Models
+## 🔬 3. Synthetic Network Models
 Three synthetic graphs are generated to match the size and approximate density of the real network:
 
 Model	Description
@@ -67,7 +67,7 @@ Watts–Strogatz (WS)	Small-world rewiring model
 
 All statistics (nodes and edges) are printed for verification.
 
-##📊 4. Network Metrics Computed
+## 📊 4. Network Metrics Computed
 A custom function computes key structural metrics:
 
 Metric	Description
@@ -81,7 +81,7 @@ Disconnected graphs are safely handled by extracting the largest connected compo
 
 A comparison table is generated using pandas.
 
-##📉 5. Degree Distribution Comparison
+## 📉 5. Degree Distribution Comparison
 A log–log plot compares degree distributions of:
 
 Real network
@@ -94,7 +94,7 @@ WS
 
 This helps identify scale-free or small-world patterns.
 
-##🏆 6. Ranking the Synthetic Models
+## 🏆 6. Ranking the Synthetic Models
 A robust ranking function evaluates similarity to the real network based on:
 
 Clustering
@@ -107,7 +107,7 @@ Assortativity
 
 NaNs are handled gracefully.
 
-##⭐ 7. Betweenness Centrality
+## ⭐ 7. Betweenness Centrality
 Betweenness centrality is computed for:
 
 The real-world network
@@ -116,7 +116,7 @@ The best matching synthetic network (with sampling for efficiency)
 
 Top 10 nodes are printed with full precision.
 
-##▶️ Running the Project
+## ▶️ Running the Project
 Install dependencies:
 
 pip install pandas numpy networkx matplotlib
